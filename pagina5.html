@@ -1,0 +1,55 @@
+<BODY background= https://i.pinimg.com/1200x/6f/48/a7/6f48a7b029729a2cc4c4e6b97514c4f3.jpg>
+   
+<FORM ACTION="" NAME="mira que chulo" ONSUBMIT="leer (); return true">
+ <input TYPE="text" size="4" value="0" NAME="numero1">
+<INPUT TYPE="text" size="4" value="1" NAME="numero2">
+ <INPUT TYPE="submit" value="Sumar los numeros">
+</FORM>
+    
+<script> 
+    function leer()
+    {
+        sumar(ejemplo.numero1.value, ejemplo.numero2.value)
+        
+    }
+    function sumar (a1, a2)
+    {var sum=number(a1)+number(a2);
+    alert(sum);
+    }
+</script>
+    
+    <video src="video_1.mp4" id="ejemplo" type="video/mp4" width=800 height=800 controls> </video>
+
+    
+    <button onclick="velocidad(0)" type="button"> parar</button>
+    <button onclick="velocidad(1)" type="button"> reproducir</button>
+    <button onclick="velocidad(2)" type="button"> x2 </button>
+    <button onclick="velocidad(4)" type="button"> x4 </button>
+    
+    <button onclick="sonido(true)" type="button"> sonido off</button>
+    <button onclick="sonido(false)" type="button"> sonido on </button>
+    
+    <button onclick="pantalla()" type="button"> full screen </button>
+    
+
+    <script>
+        var  video=document.getElementById("ejemplo")
+        
+             
+    function pantalla()
+        {
+            video.requestFullscreen();
+        }
+        
+    function sonido(rr)
+        {
+            video.muted=rr;
+        }
+        
+    function velocidad(p)
+        {
+            video.playbackRate=p;
+        }
+    </script>
+    <br><br><br>
+     <left>  <td align="left"><A href="index.html"><IMG src= https://png.pngtree.com/png-clipart/20220704/original/pngtree-left-arrow-icon-design-vector-png-image_8311490.png WIDTH="100" HEIGHT="100"> </IMG></td> </A>
